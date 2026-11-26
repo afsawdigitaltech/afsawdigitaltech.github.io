@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AFSAW DIGITAL TECH provides practical technology solutions for individuals and businesses worldwide.">
+<title>AFSAW DIGITAL TECH | Technology Solutions</title>
+<style>
+:root{--navy:#0b1730;--blue:#2563eb;--cyan:#22d3ee;--ink:#172033;--muted:#64748b;--light:#f4f7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #263653}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--cyan)}
+nav{display:flex;gap:22px;font-size:.94rem}nav a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid #64748b;color:white;padding:7px 10px;border-radius:8px}
+.hero{background:radial-gradient(circle at 80% 20%,#1e4b83,#122b50 35%,#0b1730 75%);color:#fff;padding:88px 0}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.06;margin:14px 0 20px;letter-spacing:-2px}.hero p{font-size:1.1rem;color:#d7e3f4}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid transparent}
+.primary{background:var(--blue);color:#fff}.secondary{border-color:#8ba1bf;color:#fff}
+.hero-card{background:#132b4d;border:1px solid #315176;border-radius:22px;padding:26px;box-shadow:0 25px 60px #0004}
+.orbit{aspect-ratio:1.15;border-radius:18px;background:linear-gradient(145deg,#173e70,#0b1730);display:grid;place-items:center}
+.orbit-inner{width:150px;height:150px;border:1px solid #4c83ba;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 55px #22d3ee33;font-size:3.5rem;color:var(--cyan)}
+section{padding:74px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px;color:var(--navy)}
+.section-head p,.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:23px;background:#fff;box-shadow:0 8px 24px #0b17300a}
+.icon{width:45px;height:45px;border-radius:12px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem}
+.card h3{margin:15px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.96rem}
+.about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.about-panel{background:var(--navy);color:#fff;border-radius:20px;padding:30px}.about-panel p{color:#d7e3f4}
+.ticks{padding:0;list-style:none}.ticks li{margin:12px 0}.ticks li:before{content:"✓";color:#0891b2;font-weight:800;margin-right:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-left:3px solid var(--blue);background:var(--light);border-radius:0 12px 12px 0}.step strong{color:var(--blue)}
+.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .section-head p{color:#c6d4e7}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.contact-box{background:#132b4d;border:1px solid #315176;border-radius:18px;padding:25px}
+label{display:block;font-weight:650;margin:12px 0 6px}input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:120px;resize:vertical}.form-note{font-size:.83rem;color:#c6d4e7}
+.contact-links a{display:inline-block;margin:8px 8px 0 0;color:#fff;text-decoration:underline;text-decoration-color:var(--cyan)}
+footer{background:#071124;color:#b7c5d8;padding:23px 0;font-size:.9rem}
+@media(max-width:760px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards,.steps{grid-template-columns:1fr}.hero{padding:62px 0}
+nav{display:none;position:absolute;left:0;right:0;top:60px;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav{padding:13px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home">AFSAW <span>DIGITAL TECH</span></a>
+<button class="menu" id="menuButton" aria-label="Toggle navigation">Menu ☰</button>
+<nav id="navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid"><div>
+<div class="eyebrow">Technology • Service • Support</div><h1>Practical technology for a connected world.</h1>
+<p>AFSAW DIGITAL TECH helps individuals and businesses make better use of technology through dependable IT support, device services and digital solutions.</p>
+<div class="actions"><a class="btn primary" href="#services">Explore services</a><a class="btn secondary" href="#contact">Make an enquiry</a></div>
+</div><div class="hero-card"><div class="orbit"><div class="orbit-inner">⌘</div></div><p><strong>Technology that works for you.</strong><br><span style="color:#c6d4e7">Clear communication. Practical solutions. Customer-focused service.</span></p></div></div></section>
+<section id="services"><div class="container">
+<div class="section-head"><div class="eyebrow">What we do</div><h2>Technology services built around your needs</h2><p>Choose a service or contact us to discuss a solution for your home, team or business.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🖥</div><h3>IT Support & Troubleshooting</h3><p>Help diagnosing common computer, device and technology issues, with clear guidance on next steps.</p></article>
+<article class="card"><div class="icon">⚙</div><h3>Device Installation & Maintenance</h3><p>Setup, configuration and routine maintenance for supported devices and equipment.</p></article>
+<article class="card"><div class="icon">🌐</div><h3>Networking Solutions</h3><p>Basic network setup, connectivity support and advice for homes and small businesses.</p></article>
+<article class="card"><div class="icon">🛡</div><h3>Cybersecurity Guidance</h3><p>Practical security awareness and guidance on safer accounts, devices and everyday digital habits.</p></article>
+<article class="card"><div class="icon">💻</div><h3>Web & Digital Solutions</h3><p>Digital presence and website support to help businesses communicate with customers online.</p></article>
+<article class="card"><div class="icon">🤝</div><h3>Technology Consulting</h3><p>Discuss your requirements and get help identifying suitable technology options for your needs.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="container about-grid"><div>
+<div class="eyebrow">About AFSAW</div><h2>Making technology easier to use.</h2><p class="muted">AFSAW DIGITAL TECH supports individuals and organizations with accessible, practical technology services. Our focus is understanding each customer's needs and communicating clearly about available solutions.</p>
+<ul class="ticks"><li>Service for individuals and businesses</li><li>Clear, customer-focused communication</li><li>Solutions discussed around your requirements</li></ul>
+</div><div class="about-panel"><div class="eyebrow">Our mission</div><h2 style="color:#fff">Make digital tools work better for people.</h2><p>We aim to make useful technology support easier to access, wherever our customers are based. Contact us to discuss your project, service request or business needs.</p></div></div></section>
+<section id="process"><div class="container"><div class="section-head"><div class="eyebrow">Simple process</div><h2>How to get started</h2><p>Tell us what you need. We'll discuss the request before any work is agreed.</p></div>
+<div class="steps"><div class="step"><strong>01 — Send an enquiry</strong><p class="muted">Describe the device, service or business challenge.</p></div><div class="step"><strong>02 — Discuss the solution</strong><p class="muted">We clarify the requirements, scope and availability.</p></div><div class="step"><strong>03 — Agree next steps</strong><p class="muted">Proceed only after the service, timing and any costs are confirmed.</p></div></div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Let's talk about what you need.</h2><p>Worldwide enquiries welcome. Send an email or message us on WhatsApp.</p></div>
+<div class="contact-grid"><div><h3>AFSAW DIGITAL TECH</h3><p style="color:#c6d4e7">Serving individuals and businesses. Worldwide enquiries welcome.</p>
+<p><strong>Email:</strong><br><a href="mailto:afsawdigitaltech@gmail.com">afsawdigitaltech@gmail.com</a></p>
+<p><strong>WhatsApp:</strong><br><a href="https://wa.me/201108996273" target="_blank" rel="noopener">+20 110 899 6273</a></p>
+<div class="contact-links"><a href="mailto:afsawdigitaltech@gmail.com">Email us</a><a href="https://wa.me/201108996273" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+<form class="contact-box" id="enquiryForm">
+<label for="customerName">Your name</label><input id="customerName" name="name" required placeholder="Enter your name">
+<label for="customerEmail">Email address</label><input id="customerEmail" name="email" type="email" required placeholder="you@example.com">
+<label for="service">What do you need?</label><select id="service" name="service"><option>IT support</option><option>Device installation or maintenance</option><option>Networking</option><option>Cybersecurity guidance</option><option>Web or digital solutions</option><option>Other enquiry</option></select>
+<label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell us a little about your request"></textarea>
+<button class="btn primary" type="submit" style="margin-top:15px;cursor:pointer">Prepare enquiry email</button>
+<p class="form-note">Submitting opens your email app with a pre-filled message. You can review it before sending.</p>
+</form></div></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> AFSAW DIGITAL TECH. All rights reserved.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menuButton').addEventListener('click',()=>document.getElementById('navigation').classList.toggle('open'));
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+e.preventDefault();const d=new FormData(this);
+const subject=encodeURIComponent('Website enquiry - '+d.get('service'));
+const body=encodeURIComponent('Name: '+d.get('name')+'\\nEmail: '+d.get('email')+'\\nService: '+d.get('service')+'\\n\\nMessage:\\n'+d.get('message'));
+window.location.href='mailto:afsawdigitaltech@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>
